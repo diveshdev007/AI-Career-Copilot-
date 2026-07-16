@@ -1,0 +1,9 @@
+Flask
+SQLAlchemy
+python-dotenv
+Werkzeug
+PyPDF2
+python-docx
+PyMySQL
+gunicorn==23.0.0
+groq
